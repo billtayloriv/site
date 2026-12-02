@@ -5,6 +5,7 @@ Each PR fixes the top unchecked item that fits safely (see CLAUDE.md). Check ite
 ## Quick wins (one per PR)
 
 ## Bigger items (Bill decides when)
+- [ ] Hide an event card automatically once its end time passes (a few lines in `js/main.js`), so a past event never shows between syncs, and show the "Next date coming soon" card if none are left. Nov 19 stayed up for almost two weeks after it ended.
 - [ ] Build the event cards and Event JSON-LD automatically from `data/events.json` (the file now exists; the page is still updated by hand from it).
 - [ ] Add a TSM client testimonial section once Bill has a first quote. Currently all social proof is for Work The Room.
 - [ ] Add privacy-friendly analytics (Plausible or Fathom) so Bill can see visits and RSVP clicks.
