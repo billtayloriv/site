@@ -2,6 +2,7 @@
 
 Newest first. One plain-English line per PR: what changed, plus the backlog improvement made.
 
+- 2026-12-16 Events synced: removed Dec 15 Collingswood (date passed), kept Jan 27, 2027 Haddon Heights. New design for when only one event is scheduled: a full-width featured card on computers instead of one narrow card with empty space beside it. Two and three events stay side by side, and phones still stack. Improvement: none, the quick-win backlog is empty.
 - 2026-12-01 Events synced: removed Nov 19 Haddon Heights (date passed), added Jan 27, 2027 Haddon Heights, kept Dec 15 Collingswood (now "Next up"). Improvement: none this time, the quick-win backlog is empty. Added auto-hiding past events to the backlog for Bill to decide.
 - 2026-11-19 Events synced: removed Nov 17 Swedesboro (date passed), kept Nov 19 Haddon Heights and Dec 15 Collingswood. "Next up" now on Nov 19. Improvement: event card rows line up on computers even when a city name wraps.
 - 2026-10-06 Fixed browsers showing an old saved copy of the site design after an update: every page now loads the stylesheet and script with a version tag. Confirmed event cards stay three across on computers and stack in date order on tablets and phones. Improvement: ready-made "Next date coming soon" card for when no events are booked.

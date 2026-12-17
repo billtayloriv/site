@@ -88,7 +88,7 @@ In `work-the-room.html`:
 - `{Mon}` is the three-letter month (Nov), `{D}` the day with no leading zero (7, 19).
 - `{city}, {state}` is the part of the title after the dash.
 - The `Next up` tag goes on the first (soonest) card only, and only when there are two or more events.
-- The CSS handles the layout for any count: 3 across on desktop, 2 across for exactly two events, 1 per row on tablets and phones, and a single card never stretches across the grid. Do not add layout styles per card.
+- The CSS handles the layout for any count: 3 across on desktop, 2 across for exactly two events, a full-width featured card for a single event, and 1 per row on tablets and phones. Do not add layout styles per card.
 
 **No events.** If the list is empty, replace the cards with exactly this card (approved copy, in Bill's voice). Never leave the section blank.
 ```html
