@@ -222,13 +222,29 @@ main a:not(.btn):hover::after, main a:not(.btn):focus-visible::after { transform
 .events-grid { grid-template-columns: repeat(3, 1fr); }
 .events-grid:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, 1fr); }
 .event-card { display: flex; flex-direction: column; position: relative; }
-.event-card:only-child { max-width: 560px; }
 .card.event-card .tag { position: absolute; top: -13px; right: 20px; margin: 0; background: var(--teal); color: #fff; }
 .event-card .btn-row { margin-top: auto; padding-top: 28px; }
 /* Line up heading, details and button rows across cards, even when a city name wraps */
 @supports (grid-template-rows: subgrid) {
   @media (min-width: 901px) {
     .event-card:has(> .event-head) { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; }
+  }
+}
+/* One event: a full-width featured card. Date, city and button on top, details in three columns below */
+.events-grid:has(> :only-child) { grid-template-columns: 1fr; }
+@media (min-width: 901px) {
+  .card.event-card:only-child:has(> .event-head) {
+    display: grid; grid-row: auto; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto;
+    grid-template-areas: "head btn" "meta meta"; align-items: center; gap: 28px 32px; padding: 36px 40px;
+  }
+  .event-card:only-child .event-head { grid-area: head; }
+  .event-card:only-child .event-date { width: 76px; padding: 10px 0; }
+  .event-card:only-child .event-date strong { font-size: 2.1rem; }
+  .event-card:only-child .event-head h3 { font-size: 1.5rem; }
+  .event-card:only-child .btn-row { grid-area: btn; margin: 0; padding: 0; }
+  .event-card:only-child .event-meta {
+    grid-area: meta; margin: 0; padding-top: 28px; border-top: 1px solid var(--line);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, .5fr); column-gap: 40px;
   }
 }
 .grid-4 { grid-template-columns: repeat(4, 1fr); }
